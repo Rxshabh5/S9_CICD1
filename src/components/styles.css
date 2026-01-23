@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f1f47 0%, #1e3a5f 100%);
+  color: #e0f2ff;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  padding: 1.8rem 2rem;
+  background: rgba(15, 31, 71, 0.4);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(100, 150, 255, 0.18);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.head a {
+  color: #a5d8ff;
+  text-decoration: none;
+  font-size: 1.15rem;
+  font-weight: 500;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.head a:hover {
+  color: white;
+  background: rgba(100, 150, 255, 0.15);
+}
+
+.head h3 {
+  color: #91c9ff;
+  font-size: 1.35rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  margin-left: auto;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+input[type="text"] {
+  width: 100%;
+  max-width: 480px;
+  padding: 14px 18px;
+  font-size: 1.1rem;
+  border: 1px solid rgba(100, 150, 255, 0.3);
+  border-radius: 12px;
+  background: rgba(20, 40, 80, 0.6);
+  color: #e0f2ff;
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
+  background: rgba(20, 40, 80, 0.8);
+}
+
+.glass-btn {
+  margin: 1.8rem 0;
+  padding: 14px 48px;
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 8px 30px rgba(59, 130, 246, 0.35);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+}
+
+.glass-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 40px rgba(59, 130, 246, 0.5);
+}
+
+.glass-btn:active {
+  transform: translateY(1px);
+}
+
+h1 {
+  margin-top: 2.5rem;
+  font-size: 3.2rem;
+  font-weight: 600;
+  color: #bfdbfe;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+.giyu-portrait {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(96, 165, 250, 0.4);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  margin: 1.5rem auto 2.5rem;
+  display: block;
+}
